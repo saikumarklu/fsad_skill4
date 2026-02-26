@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.springframework.org/schema/beans
+    http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+  <bean id="student1" class="klu.Spring_DI_Skill_4.Student">
+
+    <!-- Constructor Injection -->
+    <constructor-arg value="31474"/>
+    <constructor-arg value="sai"/>
+
+    <!-- Setter Injection -->
+    <property name="course" value="B.Tech"/>
+    <property name="year" value="2"/>
+
+  </bean>
+
+</beans>
